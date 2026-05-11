@@ -1,0 +1,7 @@
+SHAP Driver,Churn Impact,Affected Customers,Recommended Action,Expected Revenue Saved
+Month-to-month contract,Highest single driver,790,Offer 20% discount to switch to annual plan,"$15,552/mo"
+Low tenure (< 12 months),New customers churn 2x more,438,Personalized onboarding + check-in at month 3 and 6,Reduce early churn by ~15%
+High monthly charges (> $70),Price-sensitive segment,695,Loyalty pricing review; offer service bundle at reduced rate,"$12,500/mo"
+No online security addon,Moderate churn signal,694,Bundle online security free for first 3 months,Increase stickiness via service adoption
+Electronic check payment,Highest churn among payment methods,458,Incentivize switch to auto-pay (bank/credit card),Reduce payment friction-related churn
+No tech support,Service dissatisfaction signal,See segmentation,Proactive tech support outreach for fiber customers,Reduce service-quality-driven churn
